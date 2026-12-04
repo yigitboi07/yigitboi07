@@ -1,7 +1,7 @@
 <h2>Yiğit <img src="https://upload.wikimedia.org/wikipedia/commons/8/83/Bayrak8.gif" width="30"></h2>
 <img align='right' src="https://cdn.discordapp.com/channel-icons/1514360914885742664/d8815e92718049868d067c6826f3ef56.webp?size=1024" width="230">
 <p><em>İtfaiyeci Mentalitesi & yakında kendisi
-</br><a href="https://anticheat.ac">anticheat.ac</a> (Ocean Anticheat) bünyesinde Yönetici (Admin)
+</br><a href="https://anticheat.ac">anticheat.ac</a> (Ocean Anticheat) bünyesinde Yönetim Üyesi (Management) ve Türkiye temsilciliği sorumlusu
 </br><b>TürkSMP</b> sunucusunda Aktif Geliştirici (Baş Admin & Motor Geliştiricisi)
 </em></p>
 
